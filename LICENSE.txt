@@ -1,0 +1,15 @@
+APP SCREENS LICENSE
+
+Copyright (c) 2026 Anvol, Inc.
+
+You may use these screens, changed or not, in any number of apps that you make for yourself or for clients. You may sell those apps. No credit is needed.
+You may not sell or give away the screens themselves, or a changed version of them, as a template, a component library, a screen generator or a similar product.
+PressedPlant and LimitReached are free: anyone may use them in an app under the same terms.
+
+The software is provided "as is", without warranty of any kind. Anvol, Inc. is not liable for any claim or damage that comes from using it. You are responsible for your app, its prices and its review by the app stores.
+
+WHAT COMES FROM OTHERS
+Nothing in this folder. The drawings, the icons and the landscape pictures were made in code for this pack.
+The screens load these packages from npm when you install them:
+- Fonts under the SIL Open Font License 1.1, through @expo-google-fonts: Jost, Newsreader, Barlow Condensed, IBM Plex Mono, IBM Plex Sans, Schibsted Grotesk, Bowlby One, Karla, DM Sans, DM Mono, Libre Franklin. The license lets you bundle them with an app that you sell.
+- react-native-svg, react-native-safe-area-context, expo-font, react-native-purchases: MIT.
